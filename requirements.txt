@@ -1,0 +1,13 @@
+faiss-cpu
+sentence-transformers
+pypdf
+anthropic
+gradio
+reportlab
+scikit-learn
+pandas
+matplotlib
+# само за LLM_BACKEND="hf" (безплатен open модел, нужен е GPU):
+# transformers
+# torch
+# accelerate
